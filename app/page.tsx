@@ -643,7 +643,7 @@ export default function Home() {
 
             <article className={`experience-item experience-hover ${activeExperience === "vjp" ? "is-active" : ""}`} onClick={() => setActiveExperience((current) => (current === "vjp" ? null : "vjp"))}>
               <div className="experience-main">
-                <div className="experience-date">AUG 2024 — MAY 2026</div>
+                <div className="experience-date">AUG 2024 — PRESENT</div>
 
                 <div>
                   <h3 className="experience-role">
@@ -673,7 +673,7 @@ export default function Home() {
                   <b>Assistant Administrative Officer · Part-Time</b>
 
                   <span>TIMELINE</span>
-                  <b>Aug 2024 — May 2026</b>
+                  <b>Aug 2024 — PRESENT</b>
 
                   <span>LOCATION</span>
                   <b>Mangalagiri, Andhra Pradesh</b>
