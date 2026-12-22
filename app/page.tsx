@@ -99,7 +99,7 @@ const projects = [
     title: "AI-Driven Demand Forecasting",
     category: "MBA Final Project",
     description:
-      "Demand forecasting for sustainable e-commerce logistics using time-series analysis and forecasting models.",
+      "MBA final project on demand forecasting for sustainable e-commerce logistics. Built with time-series analysis and forecasting models to support demand planning, and presented as a live web project.",
     image: "/assets/projects/forecasting.png",
     link: "https://mbafinalproject.netlify.app/",
     accent: "copper",
@@ -109,7 +109,7 @@ const projects = [
     title: "AML / KYC Compliance",
     category: "Risk Analytics",
     description:
-      "AML/KYC compliance, customer due diligence, transaction monitoring and risk analytics project.",
+      "Risk analytics project covering AML/KYC compliance, customer due diligence and transaction monitoring, presented as a live project for reviewing compliance and risk signals.",
     image: "/assets/projects/risk.png",
     link: "https://amlkycproject2122.netlify.app/",
     accent: "red",
@@ -119,7 +119,7 @@ const projects = [
     title: "Cricket Performance Analytics",
     category: "SAS · Data Analysis",
     description:
-      "Statistical and data analysis of ICC Men's Cricket World Cup 2023 performance data.",
+      "SAS data-analysis project using statistical analysis of ICC Men's Cricket World Cup 2023 performance data to compare player and team performance.",
     image: "/assets/projects/dashboard.png",
     link: "https://sasproject2023.netlify.app/",
     accent: "green",
@@ -129,7 +129,7 @@ const projects = [
     title: "Incredible India AI",
     category: "Java · AI Web Application",
     description:
-      "AI-powered tourism web application for exploring Indian destinations and travel information.",
+      "Java AI web application for exploring Indian destinations and travel information, built as an interactive tourism experience and deployed live.",
     image: "/assets/projects/incredible-india.png",
     link: "https://incredibleindia-ai-2.onrender.com/",
     accent: "gold",
@@ -139,7 +139,7 @@ const projects = [
     title: "Chocolate Sales Report",
     category: "Tableau · Data Visualization",
     description:
-      "Interactive Tableau dashboard for analyzing chocolate sales data through business-focused visualizations and reporting.",
+      "Interactive Tableau dashboard for analyzing chocolate sales data through business-focused visualizations and reporting, published on Tableau Public.",
     image: "/assets/projects/tableau.png",
     link: "https://public.tableau.com/app/profile/puvvada.rohan.sai.pavan/viz/ChocolatesalesReport_17786751258270/Dashboard1",
     accent: "champagne",
@@ -520,7 +520,7 @@ export default function Home() {
             <div className="hero-stats">
               <div className="stat">
                 <strong>9.04</strong>
-                <span>MBA CGPA</span>
+                <span>MBA Completed · CGPA</span>
               </div>
 
               <div className="stat">
@@ -573,9 +573,10 @@ export default function Home() {
               </h2>
 
               <p>
-                I am a data-driven analyst with a background in Data Science
-                and an MBA in AI &amp; Data Science from SRM Institute of
-                Science &amp; Technology.
+                I am Puvvada Rohan Sai Pavan, a data-driven analyst with a
+                background in Data Science and a completed MBA in AI &amp;
+                Data Science from SRM Institute of Science &amp; Technology
+                (2024–2026, CGPA 9.04).
               </p>
 
               <p>
@@ -598,7 +599,7 @@ export default function Home() {
           <div className="stats">
             <div className="stat">
               <div className="stat-number">9.04</div>
-              <div className="stat-label">MBA CGPA</div>
+              <div className="stat-label">MBA Completed · CGPA</div>
             </div>
 
             <div className="stat">
@@ -657,6 +658,12 @@ export default function Home() {
                   <span className="experience-type">
                     Part-Time · Administrative Operations
                   </span>
+
+                  <ul className="experience-highlights">
+                    <li>Day-to-day college operations, documentation and administrative workflows.</li>
+                    <li>Admissions, student and parent records, accounts and fee documentation.</li>
+                    <li>UDISE data, university requirements and stakeholder coordination.</li>
+                  </ul>
                 </div>
               </div>
 
@@ -728,6 +735,12 @@ export default function Home() {
                   <span className="experience-type">
                     Internship · SAS &amp; Excel
                   </span>
+
+                  <ul className="experience-highlights">
+                    <li>Collected, cleaned and validated structured datasets in SAS and Excel.</li>
+                    <li>Exploratory and statistical analysis for trends, anomalies and data quality.</li>
+                    <li>Documented findings and prepared analytical reports.</li>
+                  </ul>
                 </div>
               </div>
 
@@ -794,6 +807,11 @@ export default function Home() {
                   <span className="experience-type">
                     Java · Web Development
                   </span>
+
+                  <ul className="experience-highlights">
+                    <li>Full-stack Java project work in the KBN College project lab.</li>
+                    <li>Web development practice across front-end and back-end tasks.</li>
+                  </ul>
                 </div>
               </div>
 
@@ -816,6 +834,11 @@ export default function Home() {
                   </p>
 
                   <span className="experience-type">Digital Literacy</span>
+
+                  <ul className="experience-highlights">
+                    <li>Supported digital and computer awareness activities.</li>
+                    <li>Helped community participants build basic computer confidence.</li>
+                  </ul>
                 </div>
               </div>
 
@@ -1032,8 +1055,8 @@ export default function Home() {
           </h2>
 
           <p className="section-description">
-            My existing skills and competencies, presented without adding
-            technologies that aren&apos;t part of my portfolio.
+            Tools and methods I use to turn business data into clear
+            decisions.
           </p>
 
           <Reveal className="skills-reveal">
@@ -1079,7 +1102,7 @@ export default function Home() {
           <Reveal className="education-reveal">
           <div className="education-grid">
             <article className="education-card education-card-srm liquid-glass glow-border mask-reveal">
-              <span>2024 — 2026</span>
+              <span>2024 — 2026 · Completed</span>
 
               <h3>MBA — AI &amp; Data Science</h3>
 
@@ -1149,8 +1172,11 @@ export default function Home() {
             </a>
           </div>
           <div className="contact-meta">
-            <span>puvvadarohansai@gmail.com</span>
-            <span>+91 93473 95265</span>
+            <span>Puvvada Rohan Sai Pavan</span>
+            <a href="mailto:puvvadarohansai@gmail.com">
+              puvvadarohansai@gmail.com
+            </a>
+            <a href="tel:+919347395265">+91 93473 95265</a>
             <span>Mangalagiri, Andhra Pradesh</span>
           </div>
           </Reveal>
@@ -1165,7 +1191,7 @@ export default function Home() {
         <div className="container footer-inner">
           <span className="footer-brand">RSP/26 — DATA · BI · AI</span>
 
-          <span>© {new Date().getFullYear()} Rohan Sai Pavan</span>
+          <span>© {new Date().getFullYear()} Puvvada Rohan Sai Pavan</span>
 
           <a href="#top">BACK TO TOP ↑</a>
         </div>
