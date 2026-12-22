@@ -8723,3 +8723,119 @@ img, svg, video, canvas {
     letter-spacing: 0.06em;
   }
 }
+
+/* =========================================================
+   PORTFOLIO POLISH — 22 DEC 2026
+   Caption contrast, contact readability, nav anchor offset,
+   visible experience highlights. Design otherwise unchanged.
+========================================================= */
+
+/* Anchor targets land below the fixed nav */
+section[id],
+.contact[id],
+.hero-section[id] {
+  scroll-margin-top: 112px;
+}
+
+@media (max-width: 760px) {
+  section[id],
+  .contact[id],
+  .hero-section[id] {
+    scroll-margin-top: 92px;
+  }
+}
+
+/* More solid nav so headings stay readable underneath it */
+.nav-pill {
+  background: rgba(255, 255, 255, 0.92) !important;
+}
+
+/* Hero photo caption: dark chip behind the name/role */
+.portrait-signature {
+  padding: 14px 18px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 16px;
+  background: linear-gradient(
+    135deg,
+    rgba(10, 18, 32, 0.82),
+    rgba(10, 18, 32, 0.62)
+  );
+  box-shadow: 0 18px 45px rgba(10, 18, 32, 0.35);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
+.signature-name {
+  color: #ffffff;
+  font-size: clamp(19px, 2.4vw, 28px);
+  font-weight: 600;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.45);
+}
+
+.signature-role {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 9px;
+  font-weight: 600;
+}
+
+/* Experience responsibilities visible without a click/hover */
+.experience-highlights {
+  max-width: 640px;
+  margin: 14px 0 6px;
+  padding-left: 18px;
+  color: rgba(23, 25, 28, 0.8);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.experience-highlights li {
+  margin-top: 3px;
+}
+
+.experience-highlights li::marker {
+  color: #b51218;
+}
+
+.experience-item {
+  padding-top: 28px;
+  padding-bottom: 28px;
+}
+
+/* Contact meta: darker, larger, tappable */
+.contact-meta {
+  gap: 18px 34px;
+  color: #24344d;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+
+.contact-meta a {
+  color: #102a4c;
+  text-decoration: underline;
+  text-decoration-color: rgba(181, 18, 24, 0.45);
+  text-underline-offset: 4px;
+}
+
+.contact-meta a:hover,
+.contact-meta a:focus-visible {
+  color: #b51218;
+}
+
+@media (max-width: 760px) {
+  .portrait-signature {
+    right: 4%;
+    bottom: 4%;
+    max-width: calc(100% - 32px);
+    padding: 11px 14px;
+  }
+
+  .contact-meta {
+    font-size: 11px;
+    gap: 12px 22px;
+  }
+
+  .experience-highlights {
+    font-size: 12.5px;
+  }
+}

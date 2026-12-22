@@ -103,7 +103,7 @@ export default function PortfolioScene() {
 
         <img
           src="/assets/profile.png"
-          alt="Rohan Sai Pavan"
+          alt="Puvvada Rohan Sai Pavan"
           className="portrait-image"
         />
       </motion.div>
@@ -135,7 +135,7 @@ export default function PortfolioScene() {
 
       {/* Portrait signature */}
       <div className="portrait-signature">
-        <div className="signature-name">ROHAN SAI PAVAN</div>
+        <div className="signature-name">PUVVADA ROHAN SAI PAVAN</div>
 
         <div className="signature-line" />
 
